@@ -156,7 +156,7 @@ Only a user who has passed the assessment under the [CAN Controller Regulations]
 
 The specific assessment content and additional requirements are prescribed and published by each division's director according to the division's operating circumstances.
 
-<span class="regulation-status regulation-status-effective">Division management, applications for controller privileges, training, assessment, authorization, downgrading and cancellation are governed by Chapters II to V of the [CAN Controller Regulations](/zh_CN/atc).</span>
+Division management, applications for controller privileges, training, assessment, authorization, downgrading and cancellation are governed by Chapters II to V of the [CAN Controller Regulations](/zh_CN/atc).
 
 ### Article 24 (Basic Duties) {#article-24}
 
@@ -238,7 +238,7 @@ All users have the right to submit suggestions and feedback to the platform Mana
 
 Feedback must be sent by email from the email address used to register the user's account to [feedback@ceruleanavi.net](mailto:feedback@ceruleanavi.net).
 
-<span class="regulation-status regulation-status-effective">Complaints concerning improper conduct by any person on the platform, including but not limited to pilots, controllers, division administrators and members of the Management Group, must likewise be submitted by email in accordance with the preceding paragraph.</span>
+Complaints concerning improper conduct by any person on the platform, including but not limited to pilots, controllers, division administrators and members of the Management Group, must likewise be submitted by email in accordance with the preceding paragraph.
 
 Questions or suggestions concerning these General Regulations or platform matters must likewise be submitted in accordance with the first paragraph.
 
