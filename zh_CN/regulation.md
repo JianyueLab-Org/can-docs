@@ -337,9 +337,9 @@ flowchart TB
   DivTW["台湾分部"]
   Director --> DeputyAdmin
   Director --> DeputyOps
-  Director --> OpsDirector
-  Director --> TrainingDirector
-  Director --> OtherMembers
+  DeputyAdmin --> OpsDirector
+  DeputyAdmin --> TrainingDirector
+  DeputyAdmin --> OtherMembers
   TrainingDirector --> DivMainland
   TrainingDirector --> DivHK
   TrainingDirector --> DivJapan

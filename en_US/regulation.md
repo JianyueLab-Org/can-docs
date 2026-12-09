@@ -337,9 +337,9 @@ flowchart TB
   DivTW["ROC Division"]
   Director --> DeputyAdmin
   Director --> DeputyOps
-  Director --> OpsDirector
-  Director --> TrainingDirector
-  Director --> OtherMembers
+  DeputyAdmin --> OpsDirector
+  DeputyAdmin --> TrainingDirector
+  DeputyAdmin --> OtherMembers
   TrainingDirector --> DivMainland
   TrainingDirector --> DivHK
   TrainingDirector --> DivJapan
