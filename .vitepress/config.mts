@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process";
 
 import { defineConfig } from "vitepress";
 import tailwindcss from "@tailwindcss/vite";
+import { withMermaid } from "vitepress-plugin-mermaid";
 
 import zhCN from "../zh_CN/ui.json";
 import enUS from "../en_US/ui.json";
@@ -255,7 +256,7 @@ function themeConfigFor(d: Dict, locale: "zh_CN" | "en_US") {
   };
 }
 
-export default defineConfig({
+export default withMermaid(defineConfig({
   // 分流页 / 不属于任何一种语言，用的是这一层的 lang / title。
   lang: zhCN.lang,
   title: zhCN.docs.title,
@@ -295,6 +296,14 @@ export default defineConfig({
     plugins: [tailwindcss()],
     // can-ui 发的是源码（.vue / .ts），SSR 时 Node 不能直接 import，必须打进包里。
     ssr: { noExternal: ["@jianyuelab-org/can-ui"] },
+    optimizeDeps: {
+      // fastdom 是 CJS，mermaid 的 chunk 却用 `import x from "fastdom"` 取默认导出。
+      // 不预打包时 vite dev 按原样下发 CJS 文件（没有任何 ESM 导出），Safari/WebKit
+      // 会抛 "Importing binding name 'default' cannot be resolved by star export
+      // entries"，整条 mermaid 链断掉、每个页面空白。预打包后 esbuild 补上 CJS→ESM
+      // 的默认导出互操作。withMermaid 会保留这里的 include。
+      include: ["fastdom", "fastdom/extensions/fastdom-promised.js"],
+    },
   },
 
   head: [
@@ -384,4 +393,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

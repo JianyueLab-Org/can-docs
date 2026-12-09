@@ -362,7 +362,7 @@
 
 ### <span class="regulation-status regulation-status-pending">第二十六条（解释权）</span> {#第二十六条}
 
-<span class="regulation-status regulation-status-pending">本条例由 CAN PRC 分部拟定，并由 CAN 管理组指定为所有分部使用，由CAN管理组负责解释。</span>
+<span class="regulation-status regulation-status-pending">本条例由 CAN PRC 分部拟定，经 CAN 管理组指定供所有分部使用，并由管理组负责解释。</span>
 
 ### <span class="regulation-status regulation-status-pending">第二十七条（修订机制）</span> {#第二十七条}
 
@@ -382,4 +382,4 @@
 
 <span class="regulation-status regulation-status-pending">教员或学员对培训、考核或处理结果有异议的，可以在结果公布后 7 日内以邮箱形式向分部管理提交书面申诉，且应带有相关证据。无法联系分部主管的，可联系管理组，由管理组代为转交。</span>
 
-<span class="regulation-status regulation-status-pending">对分部主管的申诉处理结果有异议的，或教员或学员认为有必要的，按照[CAN 总则](/zh_CN/regulation) 第三十八条相关要求向 [feedback@ceruleanavi.net](mailto:feedback@ceruleanavi.net) 提交相关反馈，由管理组处理。</span>
+<span class="regulation-status regulation-status-pending">对分部主管的申诉处理结果有异议的，或教员或学员认为有必要的，按照[《平台总则》](/zh_CN/regulation)第三十八条相关要求向 [feedback@ceruleanavi.net](mailto:feedback@ceruleanavi.net) 提交相关反馈，由管理组处理。</span>

@@ -2,7 +2,7 @@
 
 **These General Regulations are established to ensure the long-term and sustainable development of Cerulean Aviation Network ("CAN"), regulate the conduct of the platform, its users and controllers, and provide a safe and orderly flight environment.**
 
-CAN is operated and administered by JianyueLab Org. ("JYL ORG."), a community organization of JIANYUELAB LTD ("JianyueLab" or "JYL"). CAN maintains an independent management system for its day-to-day operations. Member accounts are controlled by CAN. Personal data is stored on JianyueLab's servers and infrastructure. The processing of personal information is described in the [Privacy Notice](/zh_CN/privacy), and the [JianyueLab Terms of Service](https://jianyuelab.co/legal/tos/) apply to the service.
+CAN is operated and administered by JianyueLab Org., the open-source community department of JIANYUELAB LTD ("JianyueLab" or "JYL"). CAN maintains an independent management system for its day-to-day operations. Member accounts are controlled by CAN. Personal data is stored on JianyueLab's servers and infrastructure. The processing of personal information is described in the [Privacy Notice](/zh_CN/privacy), and the [JianyueLab Terms of Service](https://jianyuelab.co/legal/tos/) apply to the service.
 
 :::warning
 By registering an account on the platform, you confirm that you have read and agree to comply with these General Regulations.
@@ -18,7 +18,7 @@ These General Regulations are established to regulate the conduct of pilots, con
 
 ### Article 2 (Operating Entity) {#article-2}
 
-CAN is a flight simulation network operated and administered by JianyueLab Org., the open-source community department of JIANYELAB LTD (UK company number 16913067), and maintains an independent management system for its day-to-day operations.
+CAN is a flight simulation network operated and administered by JianyueLab Org., the open-source community department of JIANYUELAB LTD (UK company number 16913067), and maintains an independent management system for its day-to-day operations.
 
 ### Article 3 (Definitions) {#article-3}
 
@@ -216,7 +216,7 @@ When traffic is light, crews and controllers may chat on frequency, but instruct
 
 ### Article 35 (Declaration of Distress) {#article-35}
 
-When an aircraft is in distress, it must first clearly declare “Mayday” or “Pan-pan” by voice and then set transponder code 7700. The same rule applies when no controller is present.
+When an aircraft is in distress, it must first clearly declare “Mayday” or “Pan Pan” by voice and then set transponder code 7700. The same rule applies when no controller is present.
 
 ### Article 36 (Investigation and Records) {#article-36}
 
@@ -246,7 +246,7 @@ Questions or suggestions concerning these General Regulations or platform matter
 
 The preceding paragraph does not affect a user's right to seek assistance during a connection under Articles 11 and 22. A matter raised through `.wallop` during a connection will not be accepted as feedback unless it is subsequently submitted in accordance with this Article.
 
-Applications, training and assessment matters concerning controller privileges are handled by the division director designated under Article 7 of the CAN Controller Regulations and are not subject to this Article.
+Applications, training and assessment matters concerning controller privileges are handled by the division director designated under Article 17 of the CAN Controller Regulations and are not subject to this Article.
 
 ### Article 39 (Responsible Administrator and Transfer) {#article-39}
 
@@ -322,30 +322,36 @@ All materials, data and instructions provided by the platform are for flight sim
 
 The members and contact information of the CAN Management Group are as follows:
 
-<div class="organization-chart" role="img" aria-label="The Platform Director oversees the Deputy Directors for Administration and Operations; below them are the Director of Operations, the Director of Controller Training and Division Administration, and other Management Group members; the Director of Controller Training and Division Administration oversees the Mainland China, Hong Kong, Japan, United States and ROC divisions">
-  <div class="organization-chart__node organization-chart__node--director">Platform Director</div>
-  <div class="organization-chart__connector" aria-hidden="true"></div>
-  <div class="organization-chart__level organization-chart__level--deputies">
-    <div class="organization-chart__node organization-chart__node--child">Deputy Director<br>Administration</div>
-    <div class="organization-chart__node organization-chart__node--child">Deputy Director<br>Operations</div>
-  </div>
-  <div class="organization-chart__connector" aria-hidden="true"></div>
-  <div class="organization-chart__level organization-chart__level--management">
-    <div class="organization-chart__node organization-chart__node--child">Director of Operations</div>
-    <div class="organization-chart__division-group">
-      <div class="organization-chart__node organization-chart__node--child">Director of Controller Training<br>and Division Administration</div>
-      <div class="organization-chart__connector organization-chart__connector--division" aria-hidden="true"></div>
-      <div class="organization-chart__level organization-chart__level--divisions">
-        <div class="organization-chart__node organization-chart__node--division">Mainland China Division</div>
-        <div class="organization-chart__node organization-chart__node--division">Hong Kong Division</div>
-        <div class="organization-chart__node organization-chart__node--division">Japan Division</div>
-        <div class="organization-chart__node organization-chart__node--division">United States Division</div>
-        <div class="organization-chart__node organization-chart__node--division">ROC Division</div>
-      </div>
-    </div>
-    <div class="organization-chart__node organization-chart__node--child">Other Management Group Members</div>
-  </div>
-</div>
+```mermaid
+flowchart TB
+  Director["Platform Director"]
+  DeputyAdmin["Deputy Director<br>Administration"]
+  DeputyOps["Deputy Director<br>Operations"]
+  OpsDirector["Director of Operations"]
+  TrainingDirector["Director of Controller Training<br>and Division Administration"]
+  OtherMembers["Other Management Group Members"]
+  DivMainland["Mainland China Division"]
+  DivHK["Hong Kong Division"]
+  DivJapan["Japan Division"]
+  DivUS["United States Division"]
+  DivTW["ROC Division"]
+  Director --> DeputyAdmin
+  Director --> DeputyOps
+  DeputyOps --> OpsDirector
+  DeputyOps --> OtherMembers
+  DeputyAdmin --> TrainingDirector
+  TrainingDirector --> DivMainland
+  TrainingDirector --> DivHK
+  TrainingDirector --> DivJapan
+  TrainingDirector --> DivUS
+  TrainingDirector --> DivTW
+  classDef director fill:#e8f1f8,stroke:#2b6cb0,color:#1a202c,font-weight:700
+  classDef child fill:#f7fafc,stroke:#a0aec0,color:#1a202c,font-weight:600
+  classDef division fill:#f7fafc,stroke:#90cdf4,color:#1a202c,font-size:14px
+  class Director director
+  class DeputyAdmin,DeputyOps,OpsDirector,TrainingDirector,OtherMembers child
+  class DivMainland,DivHK,DivJapan,DivUS,DivTW division
+```
 
 | Position | Name / CID | Contact | Duties |
 | --- | --- | --- | --- |
@@ -364,7 +370,7 @@ Account closure may be completed independently on the website under “Personal 
 
 ### Article 48 (Privacy Policy and Terms of Service) {#article-48}
 
-The platform is operated and administered by JianyueLab Org., the open-source community department of JianyueLab Ltd. Member accounts are controlled by the platform, are not migrated to other JianyueLab products and are not handled through a third-party account system. Personal data is stored on JianyueLab's servers and infrastructure. The [Privacy Notice](/zh_CN/privacy) applies to the processing of personal information. The [JianyueLab Terms of Service](https://jianyuelab.co/legal/tos/) apply to the service.
+The platform is operated and administered by JianyueLab Org., the open-source community department of JIANYUELAB LTD. Member accounts are controlled by the platform, are not migrated to other JianyueLab products and are not handled through a third-party account system. Personal data is stored on JianyueLab's servers and infrastructure. The [Privacy Notice](/zh_CN/privacy) applies to the processing of personal information. The [JianyueLab Terms of Service](https://jianyuelab.co/legal/tos/) apply to the service.
 
 ### Article 49 (Amendments, Publication and Status Markers) {#article-49}
 

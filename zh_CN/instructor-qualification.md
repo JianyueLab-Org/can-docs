@@ -32,7 +32,7 @@
 
 <span class="regulation-status regulation-status-pending">（六）业务能力与教学能力分别评价原则。</span>
 
-<span class="regulation-status regulation-status-pending">本办法所认定的教员资格，仅代表申请人具备在本平台指定范围内开展模拟管制培训的资格，</span>
+<span class="regulation-status regulation-status-pending">本办法所认定的教员资格，仅代表申请人具备在本平台指定范围内开展模拟管制培训的资格，不等同于席位权限的授予。</span>
 
 ## <span class="regulation-status regulation-status-pending">第二章　术语和角色定义</span>
 
@@ -118,7 +118,7 @@
 
 <span class="regulation-status regulation-status-pending">引荐您的教员数量至少为 1，不能为 0。</span>
 
-<span class="regulation-status regulation-status-pending">第九条所有条款均优先于此条，特别需要说明的是，教员的引荐不能免除第九条的 10 小时管制时长要求。</span>
+<span class="regulation-status regulation-status-pending">第九条的所有条款均优先于本条，特别需要说明的是，教员的引荐不能免除第九条的 10 小时管制时长要求。</span>
 
 ::: tip <span class="regulation-status regulation-status-pending">以下内容是对第十条的举例解释说明</span>
 <span class="regulation-status regulation-status-pending">若您在平台（本部）有 54 小时的管制时长，则您需要有两位教员向本部引荐您，方可通过业务能力证明（54 + 2 × 30 ≥ 100）。</span>
@@ -260,7 +260,7 @@
 
 <span class="regulation-status regulation-status-pending">（五）训练后复盘。</span>
 
-<span class="regulation-status regulation-status-pending">试教考核由至少一名正式教员或经批准的高级教员实施。申请人的直接指导教员可以提供意见，但原则上不得作为唯一评审人。</span>
+<span class="regulation-status regulation-status-pending">试教考核由至少一名正式教员或经批准的高等级教员（I2、I3）实施。申请人的直接指导教员可以提供意见，但原则上不得作为唯一评审人。</span>
 
 ### <span class="regulation-status regulation-status-pending">第十八条（正式任命条件）</span> {#第十八条}
 
