@@ -8,8 +8,12 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
+    "debug": "^4.4.3",
+    "jsdom": "^31.0.1",
+    "mermaid": "^11",
     "tailwindcss": "^4.3.3",
-    "vitepress": "^2.0.0-alpha.19"
+    "vitepress": "^2.0.0-alpha.19",
+    "vitepress-plugin-mermaid": "^2.0.17"
   },
   "scripts": {
     "lint": "bun scripts/check.ts",
