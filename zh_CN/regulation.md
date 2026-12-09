@@ -322,32 +322,38 @@ IFR 航路飞行应当使用满足 RVSM 规则的巡航高度层，管制员另�
 
 CAN 管理组成员及联系方式如下：
 
-<div class="organization-chart" role="img" aria-label="平台主管，下设平台副主管（管理）和平台副主管（运营）；其下设运营主管、管制员训练及分部管理主管和其他管理组成员；管制员训练及分部管理主管下设大陆、香港、日本、美国和台湾分部">
-  <div class="organization-chart__node organization-chart__node--director">平台主管</div>
-  <div class="organization-chart__connector" aria-hidden="true"></div>
-  <div class="organization-chart__level organization-chart__level--deputies">
-    <div class="organization-chart__node organization-chart__node--child">平台副主管（管理）</div>
-    <div class="organization-chart__node organization-chart__node--child">平台副主管（运营）</div>
-  </div>
-  <div class="organization-chart__connector" aria-hidden="true"></div>
-  <div class="organization-chart__level organization-chart__level--management">
-    <div class="organization-chart__node organization-chart__node--child">运营主管</div>
-    <div class="organization-chart__division-group">
-      <div class="organization-chart__node organization-chart__node--child">管制员训练及分部管理主管</div>
-      <div class="organization-chart__connector organization-chart__connector--division" aria-hidden="true"></div>
-      <div class="organization-chart__level organization-chart__level--divisions">
-        <div class="organization-chart__node organization-chart__node--division">大陆分部</div>
-        <div class="organization-chart__node organization-chart__node--division">香港分部</div>
-        <div class="organization-chart__node organization-chart__node--division">日本分部</div>
-        <div class="organization-chart__node organization-chart__node--division">美国分部</div>
-        <div class="organization-chart__node organization-chart__node--division">台湾分部</div>
-      </div>
-    </div>
-    <div class="organization-chart__node organization-chart__node--child">其他管理组成员</div>
-  </div>
-</div>
+```mermaid
+flowchart TB
+  Director["平台主管"]
+  DeputyAdmin["平台副主管（管理）"]
+  DeputyOps["平台副主管（运营）"]
+  OpsDirector["运营主管"]
+  TrainingDirector["管制员训练及分部管理主管"]
+  OtherMembers["其他管理组成员"]
+  DivMainland["大陆分部"]
+  DivHK["香港分部"]
+  DivJapan["日本分部"]
+  DivUS["美国分部"]
+  DivTW["台湾分部"]
+  Director --> DeputyAdmin
+  Director --> DeputyOps
+  Director --> OpsDirector
+  Director --> TrainingDirector
+  Director --> OtherMembers
+  TrainingDirector --> DivMainland
+  TrainingDirector --> DivHK
+  TrainingDirector --> DivJapan
+  TrainingDirector --> DivUS
+  TrainingDirector --> DivTW
+  classDef director fill:#e8f1f8,stroke:#2b6cb0,color:#1a202c,font-weight:700
+  classDef child fill:#f7fafc,stroke:#a0aec0,color:#1a202c,font-weight:600
+  classDef division fill:#f7fafc,stroke:#90cdf4,color:#1a202c,font-size:14px
+  class Director director
+  class DeputyAdmin,DeputyOps,OpsDirector,TrainingDirector,OtherMembers child
+  class DivMainland,DivHK,DivJapan,DivUS,DivTW division
+```
 
-| 职位 | 姓名 / CID| 联系方式 | 职责 |
+| 职位 | 姓名 / CID | 联系方式 | 职责 |
 | --- | --- | --- | --- |
 | 主管 | Jianyue Hugo Liang<br>（Janyue Aosugi） | [j.h.liang@jianyuelab.co](mailto:j.h.liang@jianyuelab.co) | 统筹平台整体运营与发展，负责服务器资源维护、技术开发及重大事项决策 |
 | 副主管（运营） | Huaji Cai | [hjdczy@ceruleanavi.net](mailto:hjdczy@ceruleanavi.net) | 协助主管处理日常事务，负责运营协调、服务器运维与技术开发 |
@@ -362,11 +368,11 @@ CAN 管理组成员及联系方式如下：
 
 表中的邮箱用于日常联络，不受理反馈；反馈一律依照第三十八条提交。
 
-关闭账号在网站「个人面板 → 账号」自行办理：导出个人数据后关闭账号。关闭后立即无法登录，账号行保留一年，期间同一邮箱与 CAN ID 不得再注册。无法登录时，可以通过邮件联系平台主管处理。
+关闭账号可在网站「个人面板 → 账号」自行办理：导出个人数据后关闭账号。关闭后立即无法登录，账号记录保留一年，期间同一邮箱与 CAN ID 不得再注册。无法登录时，可以通过邮件联系平台主管处理。
 
 ### 第四十八条（隐私政策及服务条款） {#第四十八条}
 
-本平台由 JianyueLab Ltd 旗下社区项目开源部门 JianyueLab Org. 负责运营和管理。成员账号由本平台自行掌握，不迁往 JianyueLab 其它产品，也不交由第三方账号体系处理。个人数据存放在 JianyueLab 的服务器和基础设施上。个人信息的处理适用本站[隐私说明](/zh_CN/privacy)。服务条款适用 JianyueLab Ltd 的[服务条款](https://jianyuelab.co/legal/tos/)。
+本平台由 JIANYUELAB LTD 旗下社区项目开源部门 JianyueLab Org. 负责运营和管理。成员账号由本平台自行掌握，不迁往 JianyueLab 其它产品，也不交由第三方账号体系处理。个人数据存放在 JianyueLab 的服务器和基础设施上。个人信息的处理适用本站[隐私说明](/zh_CN/privacy)。服务条款适用 JIANYUELAB LTD 的[服务条款](https://jianyuelab.co/legal/tos/)。
 
 ### 第四十九条（修改、公示与状态标记） {#第四十九条}
 

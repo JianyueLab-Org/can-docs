@@ -5,14 +5,14 @@ titleTemplate: false
 
 hero:
   name: "Documentation"
-  text: "Regulations, ATC guidelines and the story of the network"
+  text: "Regulations, the CAN Controller Regulations and the story of the network"
   tagline: Cerulean Aviation Network
   actions:
     - theme: brand
       text: Regulations
       link: /en_US/regulation
     - theme: alt
-      text: ATC Professional Guidelines
+      text: CAN Controller Regulations
       link: /zh_CN/atc
     - theme: alt
       text: Main Site
@@ -27,7 +27,7 @@ features:
     link: /en_US/regulation
   - icon: '<span class="can-icon can-icon-atc"></span>'
     title: ATC
-    details: Professional guidelines for working a position.
+    details: Professional guidelines for working a controller position.
     link: /zh_CN/atc
   - icon: '<span class="can-icon can-icon-about"></span>'
     title: About
@@ -36,5 +36,5 @@ features:
 ---
 
 The Chinese text governs the platform regulations. An English translation of the
-General Regulations is available here; the ATC guidelines, training observation
+General Regulations is available here; the CAN Controller Regulations, training observation
 rules, revision history and other documents remain available in Chinese only.
