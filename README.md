@@ -23,6 +23,8 @@ zh_CN/
   ATIS_prompt.md        /zh_CN/ATIS_prompt             ATIS 生成提示词
   history.md           /zh_CN/history                 平台的历史
   privacy.md           /zh_CN/privacy                 隐私说明
+  how-to-become-a-atc.md  /zh_CN/how-to-become-a-atc   怎么成为管制员
+  training-observer.md    /zh_CN/training-observer     见习观察员
   archive/
     regulation_3rd.md  /zh_CN/archive/regulation_3rd  规章制度 第三版（已归档）
     regulation_2nd.md  /zh_CN/archive/regulation_2nd  规章制度 第二版（已归档）
@@ -30,6 +32,7 @@ zh_CN/
 en_US/
   ui.json
   index.md             /en_US/
+  regulation.md        /en_US/regulation         《平台总则》英文译本
 ```
 
 `ui.json` 的键名沿用 can-web 词典里 `docs.sections.*` 和 `frame.docs.*` 的路径，
@@ -79,8 +82,8 @@ en_US/
 
 ## 没有迁过来的
 
-- **`can-web/docs/*.md`**（`apis.md`、`database.md`、`oauth.md`、
-  `roster-promotion-api.md`）是写给开发者的跨仓契约文档，链接直接指向
+- **`can-web/docs/*.md`**（`apis.md`、`oauth.md`、`roster-promotion-api.md`）
+  是写给开发者的跨仓契约文档，链接直接指向
   `../src/`，属于代码的一部分，留在 can-web。
 - **分部管制规则和分部培训材料**不在这里，也不在 can-web。规则在 can-controller
   的 `/rules`（`controller.ceruleanavi.net`，要登录）；培训材料在 can-exam 的
@@ -169,10 +172,10 @@ frontmatter 里的 `editLink: false` 单独关掉了：它是被现行规章取�
 `/zh_TW/*` 在 `deploy/nginx.conf` 里 301 到 `/zh_CN/*`。
 `/health` 由 `deploy/nginx.conf` 直接返回 200 `{"status":"ok","checks":{"nginx":"ok"}}`，给外部可用性监控用。
 
-**壳翻译了，正文没有。** 文档只有中文原文：规章是有处分效力的文本，非官方译本不
-该由这里直接发布。所以英文侧只有一个首页，导航和侧栏指向 `zh_CN/` 下的中文页
-面，`/en_US/` 首页上写明了这一点。`themeConfig.i18nRouting` 因此设成 `false` ——
-默认行为是切换语言时把 `/zh_CN/regulation` 换成 `/en_US/regulation`，那个文件不
+**壳翻译了，正文基本没有。** 规章是有处分效力的文本，非官方译本不该由这里直接发布，
+所以英文侧只有首页、《平台总则》的正式译本 `en_US/regulation.md`，其余导航和侧栏
+指向 `zh_CN/` 下的中文页面，`/en_US/` 首页上写明了这一点。`themeConfig.i18nRouting`
+因此设成 `false` —— 打开后切换语言会把 `/zh_CN/atc` 换成 `/en_US/atc`，那个文件不
 存在，会 404；关掉之后切换语言落在该语言的首页。
 
 译文落地时要做三件事：把 `config.mts` 里的 `DOC` 换成 `/<locale>/<slug>`、删掉
