@@ -7,7 +7,7 @@ import { withMermaid } from "vitepress-plugin-mermaid";
 import zhCN from "../zh_CN/ui.json";
 import enUS from "../en_US/ui.json";
 
-// 会员文档站（规划中的 docs.ceruleanavi.net）。
+// 会员文档站 docs.ceruleanavi.net。
 //
 // 正文原来是 can-web 的 /docs：src/content/docs/*.mdx，导航由
 // src/lib/docsNav.ts 组织、栏目名来自 language/*.json。
@@ -369,9 +369,9 @@ export default withMermaid(defineConfig({
     // 标记是两支品牌蓝，深浅色下都成立，所以这里不需要跟着主题换图。
     logo: "/logo.png",
 
-    // 英文侧现在只有一个首页，正文还是中文原文。默认的 i18nRouting 会把
-    // /zh_CN/archive/regulation_2nd 换成 /en_US/archive/regulation_2nd —— 那是个 404。关掉之后
-    // 切换语言回到该语言的首页。译文落地后再打开。
+    // 英文侧只有首页和《平台总则》的正式译本，其余正文还是中文原文。默认的
+    // i18nRouting 会把 /zh_CN/atc 换成 /en_US/atc —— 那是个 404。关掉之后
+    // 切换语言回到该语言的首页。其余译文落地后再打开。
     i18nRouting: false,
 
     search: {
