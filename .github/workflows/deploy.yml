@@ -34,6 +34,8 @@ jobs:
       # 的规章写着「今天更新」。这个网络里只有文档站需要它，所以那边的默认值仍是
       # 1，由调用方按需要开。
       fetch-depth: 0
+      # 与 check.yml 相同。
+      bun-version: "1.4.2"
     secrets:
       KUBECONFIG_B64: ${{ secrets.KUBECONFIG_B64 }}
       GHCR_PULL_TOKEN: ${{ secrets.GHCR_PULL_TOKEN }}
