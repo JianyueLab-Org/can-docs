@@ -60,7 +60,8 @@ const DOC = {
   instructorQualification: "/zh_CN/instructor-qualification",
   instructorManagement: "/zh_CN/instructor-management",
   instructorTraining: "/zh_CN/instructor-training",
-  atisPrompt: "/zh_CN/ATIS_prompt",
+  developers: "/zh_CN/developers",
+  architecture: "/zh_CN/architecture",
   history: "/zh_CN/history",
   privacy: "/zh_CN/privacy",
   // 归档：被现行规章取代的旧版本，新的在前。
@@ -181,6 +182,7 @@ function themeConfigFor(d: Dict, locale: "zh_CN" | "en_US") {
       { text: t.nav.regulations, link: doc.regulation, activeMatch: "/regulation" },
       { text: t.nav.atcGuidelines, link: DOC.guidelines },
       { text: t.nav.about, link: DOC.history },
+      { text: t.nav.developers.title, link: doc.developers },
     ],
     sidebar: [
       {
@@ -208,8 +210,11 @@ function themeConfigFor(d: Dict, locale: "zh_CN" | "en_US") {
         ],
       },
       {
-        text: d.docs.sections.development.title,
-        items: [{ text: f.atc.items.atisPrompt, link: doc.atisPrompt }],
+        text: t.nav.developers.title,
+        items: [
+          { text: t.nav.developers.overview, link: doc.developers },
+          { text: t.nav.developers.architecture, link: doc.architecture },
+        ],
       },
       {
         text: d.docs.sections.about.title,

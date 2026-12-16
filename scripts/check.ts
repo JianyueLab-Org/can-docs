@@ -9,7 +9,7 @@
  * 3. 新加了一篇文档却没挂进侧栏 —— 页面在，但没有入口。
  * 4. 根目录的语言分流页 index.md 不见了。
  * 5. 多出 zh_CN、en_US 以外的语言（配置里或目录里）。
- * 6. 顶栏不是四项，或者里面混进了下拉、站外链接 —— 全网切换归 can-ui。
+ * 6. 顶栏缺入口，或者里面混进了下拉、站外链接 —— 全网切换归 can-ui。
  * 7. 标题后缀不是「<页面> · <站名>」，站名取 can-ui 的 siteLabel。
  * 8. 外壳的纯函数（.vitepress/theme/frame.ts）算错：locale 换算、另一种语言的
  *    首页、顶栏图标、按 activeMatch 换算交给 CanFrame 的当前地址。
@@ -94,10 +94,11 @@ for (const dir of readdirSync(".", { withFileTypes: true })) {
     problems.push(`多出一个语言目录：${dir.name}/`);
 }
 
-// ------------------------------------------------------------ 顶栏四项
+// ------------------------------------------------------------ 顶栏入口
 for (const [locale, entry] of Object.entries(config.locales ?? {})) {
   const nav = ((entry as { themeConfig?: { nav?: { link?: string; items?: unknown }[] } }).themeConfig?.nav) ?? [];
-  if (nav.length !== 4) problems.push(`${locale} 的顶栏应该是四项（首页、规章、管制员准则、关于），现在是 ${nav.length} 项`);
+  if (nav.length !== 5 || !nav.some((item) => item.link === "/zh_CN/developers"))
+    problems.push(`${locale} 的顶栏应该有五项，且包含开发者入口`);
   for (const item of nav) {
     if (item.items) problems.push(`${locale} 的顶栏里不该有下拉：全网切换在 can-ui 的 NetworkMenu 里`);
     if (item.link && !item.link.startsWith("/")) problems.push(`${locale} 的顶栏里有站外链接：${item.link}`);
@@ -144,5 +145,5 @@ if (unique.length) {
 }
 console.log(
   `✓ 两份词典键一致（${zhKeys.size} 个）；导航里 ${referenced.size} 个页面全部存在；` +
-    `没有孤立页面；只有两种语言；顶栏四项；标题后缀成立；外壳函数成立`,
+    `没有孤立页面；只有两种语言；顶栏入口齐全；标题后缀成立；外壳函数成立`,
 );

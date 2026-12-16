@@ -20,7 +20,8 @@ zh_CN/
   instructor-qualification.md  /zh_CN/instructor-qualification  教员管理制度：教员资格认定办法（未施行）
   instructor-management.md     /zh_CN/instructor-management     教员管理制度：教员管理条例（未施行）
   instructor-training.md       /zh_CN/instructor-training       教员管理制度：教员培训与考核实施细则（未施行）
-  ATIS_prompt.md        /zh_CN/ATIS_prompt             ATIS 生成提示词
+  developers.md        /zh_CN/developers              项目与维护分工
+  architecture.md      /zh_CN/architecture            系统架构
   history.md           /zh_CN/history                 平台的历史
   privacy.md           /zh_CN/privacy                 隐私说明
   how-to-become-a-atc.md  /zh_CN/how-to-become-a-atc   怎么成为管制员

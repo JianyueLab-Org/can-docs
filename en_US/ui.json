@@ -12,9 +12,6 @@
       "controllers": {
         "title": "ATC"
       },
-      "development": {
-        "title": "Developer Documentation"
-      },
       "about": {
         "title": "About"
       },
@@ -47,8 +44,7 @@
           "instructorRatings": "Rating Definitions",
           "instructorQualification": "Instructor Qualification",
           "instructorManagement": "Instructor Management Regulations",
-          "instructorTraining": "Instructor Training and Assessment",
-          "atisPrompt": "ATIS Generation Prompt"
+          "instructorTraining": "Instructor Training and Assessment"
         }
       },
       "history": {
@@ -86,7 +82,12 @@
       "home": "Home",
       "regulations": "Regulations",
       "atcGuidelines": "ATC Guidelines",
-      "about": "About"
+      "about": "About",
+      "developers": {
+        "title": "Developers",
+        "overview": "Projects and Maintainers",
+        "architecture": "System Architecture"
+      }
     },
     "docFooter": {
       "prev": "Previous page",
