@@ -12,9 +12,6 @@
       "controllers": {
         "title": "管制员"
       },
-      "development": {
-        "title": "开发文档"
-      },
       "about": {
         "title": "关于"
       },
@@ -47,8 +44,7 @@
           "instructorRatings": "等级定义",
           "instructorQualification": "教员资格认定办法",
           "instructorManagement": "教员管理条例",
-          "instructorTraining": "教员培训与考核实施细则",
-          "atisPrompt": "ATIS 生成提示词"
+          "instructorTraining": "教员培训与考核实施细则"
         }
       },
       "history": {
@@ -86,7 +82,12 @@
       "home": "首页",
       "regulations": "规章制度",
       "atcGuidelines": "管制员准则",
-      "about": "关于"
+      "about": "关于",
+      "developers": {
+        "title": "开发者",
+        "overview": "项目与维护分工",
+        "architecture": "系统架构"
+      }
     },
     "docFooter": {
       "prev": "上一页",

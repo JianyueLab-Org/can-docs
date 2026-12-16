@@ -8,7 +8,7 @@ export function canLocale(lang: string): "zh-cn" | "en-us" {
   return /^zh/i.test(lang) ? "zh-cn" : "en-us";
 }
 
-/** config.mts 的 themeConfig.nav（四项）→ CanFrame 的 nav。 */
+/** config.mts 的 themeConfig.nav → CanFrame 的 nav。 */
 export function navItems(nav: { text: string; link: string }[]): NavItem[] {
   return nav.map((item, i) => ({ name: item.text, href: item.link, icon: ICONS[i] ?? "documentText" }));
 }
