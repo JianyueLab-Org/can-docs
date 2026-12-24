@@ -373,6 +373,32 @@ flowchart TB
 
 关闭账号可在网站「个人面板 → 账号」自行办理：导出个人数据后关闭账号。关闭后立即无法登录，账号记录保留一年，期间同一邮箱与 CAN ID 不得再注册。无法登录时，可以通过邮件联系平台主管处理。
 
+### <span class="regulation-status regulation-status-effective">第四十七条之一（管理组职务的申请与任免）</span> {#第四十七条之一}
+
+<span class="regulation-status regulation-status-effective">管理组职务的申请、任命、辞任与免职适用本条。平台主管的任命与免职由 JianyueLab Org. 决定，JianyueLab Org. 监察代表由 JianyueLab Org. 指派；分部主管的产生与罢免适用[《CAN 管制员准则》](/zh_CN/atc)。以上职务不适用本条其余各款。</span>
+
+<span class="regulation-status regulation-status-effective">职务空缺需要公开招募的，管理组应当公布职务名称、职责、要求及申请截止日期。</span>
+
+<span class="regulation-status regulation-status-effective">申请人应当是账号状态正常的用户，使用注册邮箱向平台主管提交申请，载明 CAN ID、申请职务、相关经验及可投入的时间。平台主管应当在收到申请后 72 小时内确认收件，并在申请截止后 7 日内告知结果；未获任命的，应当说明理由。</span>
+
+<span class="regulation-status regulation-status-effective">职务由平台主管征求管理组意见后任命。申请人是管理组成员的，不参与对本人申请的讨论。任命自第四十七条名单更新之日起生效。</span>
+
+<span class="regulation-status regulation-status-effective">管理组成员辞任的，应当提前 7 日通知平台主管，并完成工作与权限的交接。</span>
+
+<span class="regulation-status regulation-status-effective">管理组成员有下列情形之一的，经管理组全体成员过半数表决同意，免去其职务；被提议免职的人不参与表决，也不计入成员总数：</span>
+
+<span class="regulation-status regulation-status-effective">（一）严重违反本总则或者滥用职权；</span>
+
+<span class="regulation-status regulation-status-effective">（二）连续 30 日无故不履行职责；</span>
+
+<span class="regulation-status regulation-status-effective">（三）泄露用户个人信息或者反馈档案；</span>
+
+<span class="regulation-status regulation-status-effective">（四）不再适合担任该职务的其他情形。</span>
+
+<span class="regulation-status regulation-status-effective">免职表决前，应当告知本人理由并听取其陈述；情况紧急的，平台主管可以先行暂停其权限。被免职的人可以依照第四十二条申请复审。</span>
+
+<span class="regulation-status regulation-status-effective">职务空缺期间，由平台主管指定管理组成员暂代。</span>
+
 ### 第四十八条（隐私政策及服务条款） {#第四十八条}
 
 本平台由 JIANYUELAB LTD 旗下社区项目开源部门 JianyueLab Org. 负责运营和管理。成员账号由本平台自行掌握，不迁往 JianyueLab 其它产品，也不交由第三方账号体系处理。个人数据存放在 JianyueLab 的服务器和基础设施上。个人信息的处理适用本站[隐私说明](/zh_CN/privacy)。服务条款适用 JIANYUELAB LTD 的[服务条款](https://jianyuelab.co/legal/tos/)。

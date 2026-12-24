@@ -374,6 +374,32 @@ The email addresses in the table are for routine contact and do not accept feedb
 
 Account closure may be completed independently on the website under “Personal Panel → Account”: export personal data and then close the account. The account becomes inaccessible immediately after closure. The account record is retained for one year, during which the same email address and CAN ID may not be registered again. If the account cannot be accessed, the user may contact the Director by email.
 
+### <span class="regulation-status regulation-status-effective">Article 47-1 (Application for, Appointment to and Removal from Management Group Positions)</span> {#article-47-1}
+
+<span class="regulation-status regulation-status-effective">This Article governs applications for, appointments to, resignations from and removals from Management Group positions. The appointment and removal of the Platform Director are decided by JianyueLab Org., and the JianyueLab Org. Oversight Representative is designated by JianyueLab Org. The selection and removal of Division Directors are governed by the [CAN Controller Regulations](/zh_CN/atc). The remaining paragraphs of this Article do not apply to these positions.</span>
+
+<span class="regulation-status regulation-status-effective">Where a vacancy is to be filled by open recruitment, the Management Group must publish the position's title, duties and requirements and the application deadline.</span>
+
+<span class="regulation-status regulation-status-effective">An applicant must be a user whose account is in good standing. The application must be sent to the Platform Director from the applicant's registered email address and must state the applicant's CAN ID, the position sought, relevant experience and available time. The Platform Director must acknowledge receipt within 72 hours of receiving the application and communicate the outcome within 7 days after the application deadline. Reasons must be given to applicants who are not appointed.</span>
+
+<span class="regulation-status regulation-status-effective">Appointments are made by the Platform Director after consulting the Management Group. An applicant who is a member of the Management Group must not take part in discussion of their own application. An appointment takes effect on the date the list in Article 47 is updated.</span>
+
+<span class="regulation-status regulation-status-effective">A member of the Management Group who resigns must give the Platform Director 7 days' notice and hand over their work and access rights.</span>
+
+<span class="regulation-status regulation-status-effective">A member of the Management Group will be removed from their position by a vote of more than half of all Management Group members in any of the following circumstances. The person whose removal is proposed does not vote and is not counted in the total membership:</span>
+
+<span class="regulation-status regulation-status-effective">(1) A serious breach of these Regulations or abuse of authority;</span>
+
+<span class="regulation-status regulation-status-effective">(2) Failure to perform their duties for 30 consecutive days without good reason;</span>
+
+<span class="regulation-status regulation-status-effective">(3) Disclosure of users' personal information or feedback records;</span>
+
+<span class="regulation-status regulation-status-effective">(4) Other circumstances in which they are no longer suitable for the position.</span>
+
+<span class="regulation-status regulation-status-effective">Before a removal vote, the person concerned must be informed of the reasons and given an opportunity to respond. In urgent cases, the Platform Director may first suspend their access rights. A person who has been removed may apply for a review in accordance with Article 42.</span>
+
+<span class="regulation-status regulation-status-effective">While a position is vacant, the Platform Director designates a member of the Management Group to act in it.</span>
+
 ### Article 48 (Privacy Policy and Terms of Service) {#article-48}
 
 The platform is operated and administered by JianyueLab Org., the open-source community department of JIANYUELAB LTD. Member accounts are controlled by the platform, are not migrated to other JianyueLab products and are not handled through a third-party account system. Personal data is stored on JianyueLab's servers and infrastructure. The [Privacy Notice](/zh_CN/privacy) applies to the processing of personal information. The [JianyueLab Terms of Service](https://jianyuelab.co/legal/tos/) apply to the service.
