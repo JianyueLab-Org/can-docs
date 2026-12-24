@@ -1,9 +1,8 @@
 name: Docs Check
 
+# main 上的推送由 deploy.yml 调用这份工作流来检查，检查通过才部署。
 on:
   pull_request:
-  push:
-    branches: [main]
   workflow_call:
 
 permissions:

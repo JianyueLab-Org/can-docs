@@ -13,7 +13,7 @@ export function navItems(nav: { text: string; link: string }[]): NavItem[] {
   return nav.map((item, i) => ({ name: item.text, href: item.link, icon: ICONS[i] ?? "documentText" }));
 }
 
-/** 另一种语言的首页。正文只有中文，所以切语言落在首页（同 i18nRouting: false）。 */
+/** 另一种语言的首页。大部分正文只有中文，所以切语言落在首页（同 i18nRouting: false）。 */
 export function otherLocale(lang: string): { href: "/en_US/" | "/zh_CN/" } {
   return { href: canLocale(lang) === "zh-cn" ? "/en_US/" : "/zh_CN/" };
 }
