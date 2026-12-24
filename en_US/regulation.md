@@ -323,23 +323,26 @@ All materials, data and instructions provided by the platform are for flight sim
 The members and contact information of the CAN Management Group are as follows:
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart TB
   Director["Platform Director"]
-  DeputyAdmin["Deputy Director<br>Administration"]
-  DeputyOps["Deputy Director<br>Operations"]
-  OpsDirector["Director of Operations"]
-  TrainingDirector["Director of Controller Training<br>and Division Administration"]
-  OtherMembers["Other Management Group Members"]
+  Deputies["Deputy Platform Directors"]
+  TrainingDirector["Director of Controller Training"]
+  VADirector["Director of Virtual Airlines"]
+  SoftwareLead["Sector and Software Lead"]
+  PilotLead["Pilot Training Lead"]
+  SlackingDirector["Director of “Slacking Off”"]
   DivMainland["Mainland China Division"]
   DivHK["Hong Kong Division"]
   DivJapan["Japan Division"]
   DivUS["United States Division"]
   DivTW["ROC Division"]
-  Director --> DeputyAdmin
-  Director --> DeputyOps
-  DeputyOps --> OpsDirector
-  DeputyOps --> OtherMembers
-  DeputyAdmin --> TrainingDirector
+  Director --> Deputies
+  Deputies --> TrainingDirector
+  Deputies --> VADirector
+  Deputies --> SoftwareLead
+  Deputies --> PilotLead
+  Deputies --> SlackingDirector
   TrainingDirector --> DivMainland
   TrainingDirector --> DivHK
   TrainingDirector --> DivJapan
@@ -349,24 +352,53 @@ flowchart TB
   classDef child fill:#f7fafc,stroke:#a0aec0,color:#1a202c,font-weight:600
   classDef division fill:#f7fafc,stroke:#90cdf4,color:#1a202c,font-size:14px
   class Director director
-  class DeputyAdmin,DeputyOps,OpsDirector,TrainingDirector,OtherMembers child
+  class Deputies,TrainingDirector,VADirector,SoftwareLead,PilotLead,SlackingDirector child
   class DivMainland,DivHK,DivJapan,DivUS,DivTW division
 ```
 
 | Position | Name / CID | Contact | Duties |
 | --- | --- | --- | --- |
-| Director | Jianyue Hugo Liang<br>(Janyue Aosugi) | [j.h.liang@jianyuelab.co](mailto:j.h.liang@jianyuelab.co) | Oversees the platform's overall operation and development; responsible for server resources, technical development and major decisions |
-| Deputy Director (Operations) | Huaji Cai | [hjdczy@ceruleanavi.net](mailto:hjdczy@ceruleanavi.net) | Assists the Director with daily affairs and is responsible for operational coordination, server operations and technical development |
-| Deputy Director (Administration) | Kehao Jin | Forwarded by the Director | Assists with platform publicity, event planning and external liaison, and is responsible for community administration |
-| Director of Controller Training and Division Administration | Siwei Ma | Forwarded by the Director | Responsible for controller training, assessments and division administration, and assists in establishing operating standards |
-| Director of Operations | Peixi Li | Forwarded by the Director | Responsible for daily platform operations, community events and user services |
-| Member | Xiaosuda | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
-| Member | 1009 | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
-| Member | 10010 | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
+| Platform Director | Jianyue Hugo Liang<br>(Janyue Aosugi) | [j.h.liang@jianyuelab.co](mailto:j.h.liang@jianyuelab.co) | Oversees the platform's overall operation and development; responsible for server resource maintenance, website and server-side development, and major decisions |
+| JianyueLab Org. Oversight Representative | Kehao Jin | [k.jin@jianyuelab.co](mailto:k.jin@jianyuelab.co) | Keeps informed of the platform's operation and offers advice on behalf of JianyueLab Org. |
+| Deputy Platform Director | Huaji Cai | [hjdczy@ceruleanavi.net](mailto:hjdczy@ceruleanavi.net) | Assists the Director with daily affairs; jointly responsible for platform operations, community events, user services and coordination of specialist work |
+| Deputy Platform Director; Sector and Software Lead; United States Division Director | Peixi Li | [peixi@ceruleanavi.net](mailto:peixi@ceruleanavi.net) | Assists the Director with daily affairs; jointly responsible for platform operations, community events, user services and coordination of specialist work; develops and maintains the sector packages and desktop clients; manages the United States Division |
+| Director of Controller Training; Mainland China Division Director | Siwei Ma | [s.ma@ceruleanavi.net](mailto:s.ma@ceruleanavi.net) | Responsible for controller training, assessments and division administration, and assists in establishing operating standards; manages the Mainland China Division |
+| Director of Virtual Airlines | Vacant | Forwarded by the Director | Handles the daily administration and coordination of virtual airline affairs; assists with airline founding applications and liaises with airline leaders |
+| Japan Division Director | 1009 | Forwarded by the Director | Manages the Japan Division |
+| Hong Kong Division Director | 10010 | [sukinya@ceruleanavi.net](mailto:sukinya@ceruleanavi.net) | Manages the Hong Kong Division |
+| ROC Division Director; Publicity Lead | 10047 | Forwarded by the Director | Manages the ROC Division; handles platform publicity and official account operations |
+| Pilot Training Lead | 1001 | Forwarded by the Director | Responsible for pilot training and newcomer guidance |
+| Director of “Slacking Off” | Xiaosuda | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
 
 The email addresses in the table are for routine contact and do not accept feedback. All feedback must be submitted in accordance with Article 38.
 
 Account closure may be completed independently on the website under “Personal Panel → Account”: export personal data and then close the account. The account becomes inaccessible immediately after closure. The account record is retained for one year, during which the same email address and CAN ID may not be registered again. If the account cannot be accessed, the user may contact the Director by email.
+
+### <span class="regulation-status regulation-status-effective">Article 47-1 (Application for, Appointment to and Removal from Management Group Positions)</span> {#article-47-1}
+
+<span class="regulation-status regulation-status-effective">This Article governs applications for, appointments to, resignations from and removals from Management Group positions. The appointment and removal of the Platform Director are decided by JianyueLab Org., and the JianyueLab Org. Oversight Representative is designated by JianyueLab Org. The selection and removal of Division Directors are governed by the [CAN Controller Regulations](/zh_CN/atc). The remaining paragraphs of this Article do not apply to these positions.</span>
+
+<span class="regulation-status regulation-status-effective">Where a vacancy is to be filled by open recruitment, the Management Group must publish the position's title, duties and requirements and the application deadline.</span>
+
+<span class="regulation-status regulation-status-effective">An applicant must be a user whose account is in good standing. The application must be sent to the Platform Director from the applicant's registered email address and must state the applicant's CAN ID, the position sought, relevant experience and available time. The Platform Director must acknowledge receipt within 72 hours of receiving the application and communicate the outcome within 7 days after the application deadline. Reasons must be given to applicants who are not appointed.</span>
+
+<span class="regulation-status regulation-status-effective">Appointments are made by the Platform Director after consulting the Management Group. An applicant who is a member of the Management Group must not take part in discussion of their own application. An appointment takes effect on the date the list in Article 47 is updated.</span>
+
+<span class="regulation-status regulation-status-effective">A member of the Management Group who resigns must give the Platform Director 7 days' notice and hand over their work and access rights.</span>
+
+<span class="regulation-status regulation-status-effective">A member of the Management Group will be removed from their position by a vote of more than half of all Management Group members in any of the following circumstances. The person whose removal is proposed does not vote and is not counted in the total membership:</span>
+
+<span class="regulation-status regulation-status-effective">(1) A serious breach of these Regulations or abuse of authority;</span>
+
+<span class="regulation-status regulation-status-effective">(2) Failure to perform their duties for 30 consecutive days without good reason;</span>
+
+<span class="regulation-status regulation-status-effective">(3) Disclosure of users' personal information or feedback records;</span>
+
+<span class="regulation-status regulation-status-effective">(4) Other circumstances in which they are no longer suitable for the position.</span>
+
+<span class="regulation-status regulation-status-effective">Before a removal vote, the person concerned must be informed of the reasons and given an opportunity to respond. In urgent cases, the Platform Director may first suspend their access rights. A person who has been removed may apply for a review in accordance with Article 42.</span>
+
+<span class="regulation-status regulation-status-effective">While a position is vacant, the Platform Director designates a member of the Management Group to act in it.</span>
 
 ### Article 48 (Privacy Policy and Terms of Service) {#article-48}
 
