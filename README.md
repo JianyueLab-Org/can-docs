@@ -36,23 +36,26 @@ en_US/
   regulation.md        /en_US/regulation         《平台总则》英文译本
 ```
 
-`ui.json` 的键名沿用 can-web 词典里 `docs.sections.*` 和 `frame.docs.*` 的路径，
-两边可以直接对着搬。`frame` 块是外壳（`CanFrame`）用的文案：跳转到主内容、菜单、
+`ui.json` 里 `docs.sections.*` 是侧栏的分组名，`frame.docs.*` 是侧栏条目名和本页
+目录的标题。`frame` 块的其余部分是外壳（`CanFrame`）用的文案：跳转到主内容、菜单、
 快速跳转、外观、语言切换。没有 `theme.network`：网络站点
 列表不在这里。`.vitepress/config.mts` 只从这两份文件里取字，导航结构本身
 写成一份共用的 `themeConfigFor()`，免得各语言各自漂移。两份词典的键必须一一对
-应，链接地址集中在 `config.mts` 顶部的 `DOC` 里。
+应，链接地址集中在 `config.mts` 顶部的 `DOC` 和 `docsFor()` 里。
 
 ## 内容从哪来
 
-`atc.md`、`history.md` 和归档的 `archive/regulation.md` 来自 can-web 的 `/docs`
-版块（`src/content/docs/*.mdx`），**正文一字未改**：
+`atc.md`、`history.md` 和归档的第一版、第二版规章来自 can-web 的 `/docs` 版块
+（`src/content/docs/*.mdx`，can-web 里已删除）。`atc.md` 和 `history.md` 迁入后在
+本站修订过。归档的第三版是在本站写的，没有 can-web 原文件：
 
-| 本站路径                      | 原路径                   | 原文件                                  |
-| ----------------------------- | ------------------------ | --------------------------------------- |
-| `/zh_CN/atc`                | `/docs/atc`            | `src/content/docs/atc.mdx`            |
-| `/zh_CN/history`            | `/docs/history`        | `src/content/docs/history.mdx`        |
-| `/zh_CN/archive/regulation` | `/docs/regulation_1st` | `src/content/docs/regulation_1st.mdx` |
+| 本站路径                          | 原路径                   | 原文件                                  |
+| --------------------------------- | ------------------------ | --------------------------------------- |
+| `/zh_CN/atc`                    | `/docs/atc`            | `src/content/docs/atc.mdx`            |
+| `/zh_CN/history`                | `/docs/history`        | `src/content/docs/history.mdx`        |
+| `/zh_CN/archive/regulation`     | `/docs/regulation_1st` | `src/content/docs/regulation_1st.mdx` |
+| `/zh_CN/archive/regulation_2nd` | `/docs/regulation_2nd` | `src/content/docs/regulation_2nd.mdx` |
+| `/zh_CN/archive/regulation_3rd` | 无                       | 无                                      |
 
 迁移时只改了两处**呈现**，没有改任何规章文字：
 
@@ -64,10 +67,8 @@ en_US/
    个是纯文本却看着像链接）。拆成了两个各自正确的 `mailto:`。
 
 `zh_CN/regulation.md` 不是迁移来的，是管理组自己修订的文本。它现在是**第四版**，
-标题《Cerulean Aviation Network 平台总则》，按章—条—款—项写成法条体：九章五十二
-条，其中第四章「管制员准则」和第三章里的飞行细则（RVSM 高度层、SID／STAR、管制空
-域、倍速、30 秒起飞、40 秒脱离跑道、50 米滑行间隔、单一有效连接）是这一版补进来
-的。
+标题《Cerulean Aviation Network 平台总则》，按章—条—款—项写成法条体：九章五十一
+条。
 
 **换版换的是文本，不是地址。** 现行文本永远写在 `zh_CN/regulation.md`，被它取代的
 那一版移进 `archive/`：第四版发布时，第三版从这里移到了
@@ -83,9 +84,8 @@ en_US/
 
 ## 没有迁过来的
 
-- **`can-web/docs/*.md`**（`apis.md`、`oauth.md`、`roster-promotion-api.md`）
-  是写给开发者的跨仓契约文档，链接直接指向
-  `../src/`，属于代码的一部分，留在 can-web。
+- **`can-web/docs/*.md`**（`apis.md`、`database.md`、`oauth.md`、
+  `roster-promotion-api.md`）是写给开发者的文档，留在 can-web。
 - **分部管制规则和分部培训材料**不在这里，也不在 can-web。规则在 can-controller
   的 `/rules`（`controller.ceruleanavi.net`，要登录）；培训材料在 can-exam 的
   `/training`（`exam.ceruleanavi.net`，公开）。
@@ -179,8 +179,8 @@ frontmatter 里的 `editLink: false` 单独关掉了：它是被现行规章取�
 因此设成 `false` —— 打开后切换语言会把 `/zh_CN/atc` 换成 `/en_US/atc`，那个文件不
 存在，会 404；关掉之后切换语言落在该语言的首页。
 
-译文落地时要做三件事：把 `config.mts` 里的 `DOC` 换成 `/<locale>/<slug>`、删掉
-各语言首页上「只有中文」的说明、把 `i18nRouting` 打开。
+一篇译文落地时，在 `config.mts` 的 `docsFor()` 里把它的英文地址指到
+`/en_US/<slug>`，并更新英文首页上的语言说明。全部译完后再打开 `i18nRouting`。
 
 ### 按浏览器语言自动选择
 
@@ -188,7 +188,7 @@ frontmatter 里的 `editLink: false` 单独关掉了：它是被现行规章取�
 在 `<head>` 同步执行，在首屏之前决定去 `/zh_CN/` 还是 `/en_US/`。静态站没有服务
 端，所以这件事只能在客户端做。几条克制的规则：
 
-- **只在 `/` 和两个语言首页上判断。** 文档页一律不跳 —— 正文只有中文，把点进
+- **只在 `/` 和两个语言首页上判断。** 文档页一律不跳 —— 大部分正文只有中文，把点进
   `/zh_CN/regulation` 的人送去 `/en_US/` 是让他丢掉正要读的东西。
 - **自动检测只发生在 `/`。** 直接打开 `/zh_CN/` 或 `/en_US/` 是明确的意思，不
   改，所以在英文首页上切回简体中文不会被脚本弹回去。

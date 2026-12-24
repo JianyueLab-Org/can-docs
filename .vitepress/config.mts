@@ -9,14 +9,12 @@ import enUS from "../en_US/ui.json";
 
 // 会员文档站 docs.ceruleanavi.net。
 //
-// 正文原来是 can-web 的 /docs：src/content/docs/*.mdx，导航由
-// src/lib/docsNav.ts 组织、栏目名来自 language/*.json。
+// 管制员准则、平台历史、第一版和第二版规章来自 can-web 原来的 /docs，其余正文在
+// 本仓库写成。
 //
 // 目录按标准 locale 代码分：zh_CN/ 和 en_US/，每种语言的正文和壳文案
-// （ui.json）都在自己的文件夹里，URL 就是 /zh_CN/... 和 /en_US/...。ui.json 的
-// 键名沿用 can-web 词典里 docs.sections.* 和 frame.docs.* 的路径，两边可以直接
-// 对着搬，读者看到的也是同一套名字。只有这两种语言；全网的站点清单不在这里，
-// 来自 can-ui 的 sites.ts。
+// （ui.json）都在自己的文件夹里，URL 就是 /zh_CN/... 和 /en_US/...。只有这两种
+// 语言；全网的站点清单不在这里，来自 can-ui 的 sites.ts。
 //
 // 根目录 index.md 是语言分流页：没有哪种语言占着 /，进来的人由下面的脚本按浏览
 // 器语言送去 /zh_CN/ 或 /en_US/。
@@ -47,7 +45,7 @@ type Dict = typeof zhCN;
  *
  * 归档不是收纳，是**接住站外引用**：`ceruleanavi.net/docs/regulation_2nd` 印在验证
  * 邮件里、写在 Discord 置顶里，can-web 那边的转发页把它送到这里。所以旧版本删不
- * 得，也不该悄悄改 —— 两份归档页都用 frontmatter 关掉了「在 GitHub 上编辑此页」。
+ * 得，也不该悄悄改 —— 三份归档页都用 frontmatter 关掉了「在 GitHub 上编辑此页」。
  */
 const DOC = {
   // 中文正式文本及尚无英文译本的页面。
@@ -82,7 +80,7 @@ function docsFor(locale: "zh_CN" | "en_US") {
  * 按浏览器语言自动选语言。静态站没有服务端，所以放在 <head> 里同步跑，在首屏之
  * 前决定去留。几条克制的规则，避免比自动跳转更烦人的东西：
  *
- * * **只在 / 和两个语言首页上判断。** 文档页一律不跳 —— 正文只有中文，把点进
+ * * **只在 / 和两个语言首页上判断。** 文档页一律不跳 —— 大部分正文只有中文，把点进
  *   /zh_CN/archive/regulation_2nd 的人送去 /en_US/ 是让他丢掉正要读的东西。
  * * **自动检测只发生在 /。** 直接打开 /zh_CN/ 或 /en_US/ 是明确的意思，不改。
  * * **?lang=zh / ?lang=en 是显式覆盖**，会记进 localStorage，之后一直按它来；
@@ -107,7 +105,7 @@ const AUTO_LOCALE_SCRIPT = `(function () {
     var saved = read("localStorage", KEY);
     if (saved) return go(saved);
     if (here !== "") return;
-    // 全网共享的语言选择。另外六个站把它写在父域上（can-ui 的 ThemeLangControls），
+    // 全网共享的语言选择。其他站把它写在父域上（can-ui 的 ThemeLangControls），
     // 所以在主站上选过语言的人来到文档站，不该再被浏览器语言猜一次。
     //
     // 只在根路径上参考它，也就是上面那行守卫之后 —— 已经站在 /zh_CN/ 或 /en_US/
@@ -122,7 +120,7 @@ const AUTO_LOCALE_SCRIPT = `(function () {
       : [navigator.language || ""];
     for (var i = 0; i < langs.length; i++) if (/^zh/i.test(langs[i])) return go("zh");
     // 浏览器一个语言都没报，就走默认的中文 —— 这个网络的默认语言是中文，
-    // 文档正文也只有中文。
+    // 大部分文档正文也只有中文。
     go(langs.join("") ? "en" : "zh");
   } catch (e) {}
 })();`;
@@ -248,8 +246,8 @@ function themeConfigFor(d: Dict, locale: "zh_CN" | "en_US") {
       // 并，所以不写 timeStyle 就只剩日期 —— 规章页上「几点几分」是噪声。
       formatOptions: {
         dateStyle: "long" as const,
-        // 按**页面**语言格式化，不按访客浏览器的。正文只有中文、两种语言都指向
-        // 它，日期跟着页面走才不会一页之内两种写法。
+        // 按**页面**语言格式化，不按访客浏览器的。日期跟着页面走才不会一页之内
+        // 两种写法。
         forceLocale: true,
       },
     },
@@ -320,10 +318,7 @@ export default withMermaid(defineConfig({
     ["meta", { media: "(prefers-color-scheme: light)", name: "theme-color", content: "#ffffff" }],
     ["meta", { media: "(prefers-color-scheme: dark)", name: "theme-color", content: "#0b0f14" }],
     ["script", {}, AUTO_LOCALE_SCRIPT],
-    // 站点图标。文档站原先一个都没有，浏览器标签上是 VitePress 的默认图标 ——
-    // 六个 Web 组件里只有这一个还在用别人的标志。
-    //
-    // svg 放在最前：支持的浏览器会优先取它，一个矢量图在任何缩放下都清楚；不
+    // 站点图标。svg 放在最前：支持的浏览器会优先取它，一个矢量图在任何缩放下都清楚；不
     // 支持的（Safari 一直到 16）会往下退到 32 的 png。
     ["link", { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
     [

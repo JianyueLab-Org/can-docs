@@ -1,6 +1,7 @@
 /**
- * can-docs 的门禁。CI（组织的 deploy-k8s.yml）在 docker build 之前跑
- * `bun run lint`。下面每一条坏了都是**静默**的，`docs:build` 照样通过：
+ * can-docs 的门禁，即 `bun run lint`。CI 在两处跑它：check.yml（PR 上，以及部署
+ * 之前由 deploy.yml 调用），和组织的 deploy-k8s.yml（docker build 之前）。下面每
+ * 一条坏了都是**静默**的，`docs:build` 照样通过：
  *
  * 1. 两份 ui.json 的键漂了 —— 缺的那个键会在页面上渲染成 undefined。
  * 2. 导航或侧栏指向一个不存在的页面。VitePress 的死链检查只看 markdown 里的链
