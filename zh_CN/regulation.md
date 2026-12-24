@@ -325,21 +325,23 @@ CAN 管理组成员及联系方式如下：
 ```mermaid
 flowchart TB
   Director["平台主管"]
-  DeputyAdmin["平台副主管（管理）"]
-  DeputyOps["平台副主管（运营）"]
-  OpsDirector["运营主管"]
-  TrainingDirector["管制员训练及分部管理主管"]
-  OtherMembers["其他管理组成员"]
+  Deputies["平台副主管"]
+  TrainingDirector["管制训练主管"]
+  VADirector["虚拟航司主管"]
+  SoftwareLead["扇区与软件负责人"]
+  PilotLead["飞行员培训负责人"]
+  SlackingDirector["“摸鱼”主管"]
   DivMainland["大陆分部"]
   DivHK["香港分部"]
   DivJapan["日本分部"]
   DivUS["美国分部"]
   DivTW["台湾分部"]
-  Director --> DeputyAdmin
-  Director --> DeputyOps
-  DeputyOps --> OpsDirector
-  DeputyOps --> OtherMembers
-  DeputyAdmin --> TrainingDirector
+  Director --> Deputies
+  Deputies --> TrainingDirector
+  Deputies --> VADirector
+  Deputies --> SoftwareLead
+  Deputies --> PilotLead
+  Deputies --> SlackingDirector
   TrainingDirector --> DivMainland
   TrainingDirector --> DivHK
   TrainingDirector --> DivJapan
@@ -349,22 +351,23 @@ flowchart TB
   classDef child fill:#f7fafc,stroke:#a0aec0,color:#1a202c,font-weight:600
   classDef division fill:#f7fafc,stroke:#90cdf4,color:#1a202c,font-size:14px
   class Director director
-  class DeputyAdmin,DeputyOps,OpsDirector,TrainingDirector,OtherMembers child
+  class Deputies,TrainingDirector,VADirector,SoftwareLead,PilotLead,SlackingDirector child
   class DivMainland,DivHK,DivJapan,DivUS,DivTW division
 ```
 
 | 职位 | 姓名 / CID | 联系方式 | 职责 |
 | --- | --- | --- | --- |
-| 主管 | Jianyue Hugo Liang<br>（Janyue Aosugi） | [j.h.liang@jianyuelab.co](mailto:j.h.liang@jianyuelab.co) | 统筹平台整体运营与发展，负责服务器资源维护、技术开发及重大事项决策 |
-| 副主管（运营） | Huaji Cai | [hjdczy@ceruleanavi.net](mailto:hjdczy@ceruleanavi.net) | 协助主管处理日常事务，负责运营协调、服务器运维与技术开发 |
-| 副主管（管理） | Kehao Jin | [k.jin@jianyuelab.co](mailto:k.jin@jianyuelab.co) | 协助主管开展平台宣传、活动策划与外部联络，负责社区管理事务 |
-| 管制员训练及分部管理主管 | Siwei Ma | [s.ma@ceruleanavi.net](mailto:s.ma@ceruleanavi.net) | 负责管制员训练、考核与分部管理，协助制定相关运行规范 |
-| 运营主管 | Peixi Li | [peixi@ceruleanavi.net](mailto:peixi@ceruleanavi.net) | 负责平台日常运营、社区活动组织与用户服务 |
+| 平台主管 | Jianyue Hugo Liang<br>（Janyue Aosugi） | [j.h.liang@jianyuelab.co](mailto:j.h.liang@jianyuelab.co) | 统筹平台整体运营与发展，负责服务器资源维护、网站与服务端开发及重大事项决策 |
+| JianyueLab Org. 监察代表 | Kehao Jin | [k.jin@jianyuelab.co](mailto:k.jin@jianyuelab.co) | 代表 JianyueLab Org. 了解平台运营情况并提出意见 |
+| 平台副主管 | Huaji Cai | [hjdczy@ceruleanavi.net](mailto:hjdczy@ceruleanavi.net) | 协助主管处理日常事务，共同负责平台运营、社区活动、用户服务及各专项工作的协调 |
+| 平台副主管、扇区与软件负责人、美国分部主管 | Peixi Li | [peixi@ceruleanavi.net](mailto:peixi@ceruleanavi.net) | 协助主管处理日常事务，共同负责平台运营、社区活动、用户服务及各专项工作的协调；负责扇区包与桌面客户端的开发和维护；兼管美国分部 |
+| 管制训练主管、大陆分部主管 | Siwei Ma | [s.ma@ceruleanavi.net](mailto:s.ma@ceruleanavi.net) | 负责管制员训练、考核与分部管理，协助制定相关运行规范；兼管大陆分部 |
+| 虚拟航司主管 | 暂缺 | 经主管转交 | 负责虚拟航司事务的日常管理与协调，协助处理航司成立申请，联络各航司负责人 |
+| 日本分部主管 | 1009 | 经主管转交 | 负责日本分部的管理 |
+| 香港分部主管 | 10010 | [sukinya@ceruleanavi.net](mailto:sukinya@ceruleanavi.net) | 负责香港分部的管理 |
+| 台湾分部主管、宣传负责人 | 10047 | 经主管转交 | 负责台湾分部的管理，以及平台宣传和官号运营 |
+| 飞行员培训负责人 | 1001 | 经主管转交 | 负责飞行员培训与新手引导 |
 | “摸鱼”主管 | Xiaosuda | 经主管转交 | 协助平台日常运营、社区维护与资料整理 |
-| 成员 | 1009 | 经主管转交 | 协助平台日常运营、社区维护与资料整理 |
-| 成员 | 10010 | [sukinya@ceruleanavi.net](mailto:sukinya@ceruleanavi.net) | 协助平台日常运营、社区维护与资料整理 |
-| 成员 | 10047 | 经主管转交 | 负责平台宣传及官号运营 |
-| 成员 | 1001 | 经主管移交 | 负责飞行员相关的培训和新手引导 |
 
 表中的邮箱用于日常联络，不受理反馈；反馈一律依照第三十八条提交。
 

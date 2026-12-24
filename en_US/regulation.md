@@ -323,23 +323,26 @@ All materials, data and instructions provided by the platform are for flight sim
 The members and contact information of the CAN Management Group are as follows:
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart TB
   Director["Platform Director"]
-  DeputyAdmin["Deputy Director<br>Administration"]
-  DeputyOps["Deputy Director<br>Operations"]
-  OpsDirector["Director of Operations"]
-  TrainingDirector["Director of Controller Training<br>and Division Administration"]
-  OtherMembers["Other Management Group Members"]
+  Deputies["Deputy Platform Directors"]
+  TrainingDirector["Director of Controller Training"]
+  VADirector["Director of Virtual Airlines"]
+  SoftwareLead["Sector and Software Lead"]
+  PilotLead["Pilot Training Lead"]
+  SlackingDirector["Director of “Slacking Off”"]
   DivMainland["Mainland China Division"]
   DivHK["Hong Kong Division"]
   DivJapan["Japan Division"]
   DivUS["United States Division"]
   DivTW["ROC Division"]
-  Director --> DeputyAdmin
-  Director --> DeputyOps
-  DeputyOps --> OpsDirector
-  DeputyOps --> OtherMembers
-  DeputyAdmin --> TrainingDirector
+  Director --> Deputies
+  Deputies --> TrainingDirector
+  Deputies --> VADirector
+  Deputies --> SoftwareLead
+  Deputies --> PilotLead
+  Deputies --> SlackingDirector
   TrainingDirector --> DivMainland
   TrainingDirector --> DivHK
   TrainingDirector --> DivJapan
@@ -349,20 +352,23 @@ flowchart TB
   classDef child fill:#f7fafc,stroke:#a0aec0,color:#1a202c,font-weight:600
   classDef division fill:#f7fafc,stroke:#90cdf4,color:#1a202c,font-size:14px
   class Director director
-  class DeputyAdmin,DeputyOps,OpsDirector,TrainingDirector,OtherMembers child
+  class Deputies,TrainingDirector,VADirector,SoftwareLead,PilotLead,SlackingDirector child
   class DivMainland,DivHK,DivJapan,DivUS,DivTW division
 ```
 
 | Position | Name / CID | Contact | Duties |
 | --- | --- | --- | --- |
-| Director | Jianyue Hugo Liang<br>(Janyue Aosugi) | [j.h.liang@jianyuelab.co](mailto:j.h.liang@jianyuelab.co) | Oversees the platform's overall operation and development; responsible for server resources, technical development and major decisions |
-| Deputy Director (Operations) | Huaji Cai | [hjdczy@ceruleanavi.net](mailto:hjdczy@ceruleanavi.net) | Assists the Director with daily affairs and is responsible for operational coordination, server operations and technical development |
-| Deputy Director (Administration) | Kehao Jin | Forwarded by the Director | Assists with platform publicity, event planning and external liaison, and is responsible for community administration |
-| Director of Controller Training and Division Administration | Siwei Ma | Forwarded by the Director | Responsible for controller training, assessments and division administration, and assists in establishing operating standards |
-| Director of Operations | Peixi Li | Forwarded by the Director | Responsible for daily platform operations, community events and user services |
-| Member | Xiaosuda | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
-| Member | 1009 | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
-| Member | 10010 | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
+| Platform Director | Jianyue Hugo Liang<br>(Janyue Aosugi) | [j.h.liang@jianyuelab.co](mailto:j.h.liang@jianyuelab.co) | Oversees the platform's overall operation and development; responsible for server resource maintenance, website and server-side development, and major decisions |
+| JianyueLab Org. Oversight Representative | Kehao Jin | [k.jin@jianyuelab.co](mailto:k.jin@jianyuelab.co) | Keeps informed of the platform's operation and offers advice on behalf of JianyueLab Org. |
+| Deputy Platform Director | Huaji Cai | [hjdczy@ceruleanavi.net](mailto:hjdczy@ceruleanavi.net) | Assists the Director with daily affairs; jointly responsible for platform operations, community events, user services and coordination of specialist work |
+| Deputy Platform Director; Sector and Software Lead; United States Division Director | Peixi Li | [peixi@ceruleanavi.net](mailto:peixi@ceruleanavi.net) | Assists the Director with daily affairs; jointly responsible for platform operations, community events, user services and coordination of specialist work; develops and maintains the sector packages and desktop clients; manages the United States Division |
+| Director of Controller Training; Mainland China Division Director | Siwei Ma | [s.ma@ceruleanavi.net](mailto:s.ma@ceruleanavi.net) | Responsible for controller training, assessments and division administration, and assists in establishing operating standards; manages the Mainland China Division |
+| Director of Virtual Airlines | Vacant | Forwarded by the Director | Handles the daily administration and coordination of virtual airline affairs; assists with airline founding applications and liaises with airline leaders |
+| Japan Division Director | 1009 | Forwarded by the Director | Manages the Japan Division |
+| Hong Kong Division Director | 10010 | [sukinya@ceruleanavi.net](mailto:sukinya@ceruleanavi.net) | Manages the Hong Kong Division |
+| ROC Division Director; Publicity Lead | 10047 | Forwarded by the Director | Manages the ROC Division; handles platform publicity and official account operations |
+| Pilot Training Lead | 1001 | Forwarded by the Director | Responsible for pilot training and newcomer guidance |
+| Director of “Slacking Off” | Xiaosuda | Forwarded by the Director | Assists with daily platform operations, community maintenance and documentation |
 
 The email addresses in the table are for routine contact and do not accept feedback. All feedback must be submitted in accordance with Article 38.
 
