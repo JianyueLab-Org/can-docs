@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # 静态站：前一段构建，后一段只有产物和一个 nginx。
-FROM oven/bun:1 AS build
+FROM oven/bun:1.4.5 AS build
 WORKDIR /app
 
 # 页脚那行「最后更新」的时间戳是 VitePress 拿 `git log` 逐个文件问出来的，而
