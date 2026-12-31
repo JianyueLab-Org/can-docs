@@ -36,5 +36,5 @@ features:
 ---
 
 The Chinese text governs the platform regulations. An English translation of the
-General Regulations is available here; the CAN Controller Regulations, training observation
+General Regulations and the [privacy notice](/en_US/privacy) are available here; the CAN Controller Regulations, training observation
 rules, revision history and other documents remain available in Chinese only.

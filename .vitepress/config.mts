@@ -28,7 +28,7 @@ type Dict = typeof zhCN;
 
 /**
  * 文档现在的地址。中文使用 zh_CN/ 下的正式文本；英文侧仅已完成正式译文的
- * 《平台总则》使用 en_US/ 页面，其余页面继续指向中文原文。
+ * 《平台总则》和隐私说明使用 en_US/ 页面，其余页面继续指向中文原文。
  *
  * **规章的现行版本永远是 `regulation`**，归档里放被它取代的旧版本 —— 现在有三
  * 份。第二版原来不在这个仓库：它住在 can-web 的 `/docs/regulation_2nd`，是第三版
@@ -71,8 +71,9 @@ const DOC = {
 function docsFor(locale: "zh_CN" | "en_US") {
   return {
     ...DOC,
-    // 英文侧目前只有《平台总则》的正式译本。
+    // 英文侧目前只有《平台总则》的正式译本和隐私说明。
     regulation: locale === "en_US" ? "/en_US/regulation" : DOC.regulation,
+    privacy: locale === "en_US" ? "/en_US/privacy" : DOC.privacy,
   };
 }
 

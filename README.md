@@ -34,6 +34,7 @@ en_US/
   ui.json
   index.md             /en_US/
   regulation.md        /en_US/regulation         《平台总则》英文译本
+  privacy.md           /en_US/privacy            隐私说明英文版，和中文版同时修改
 ```
 
 `ui.json` 里 `docs.sections.*` 是侧栏的分组名，`frame.docs.*` 是侧栏条目名和本页
@@ -174,7 +175,8 @@ frontmatter 里的 `editLink: false` 单独关掉了：它是被现行规章取�
 `/health` 由 `deploy/nginx.conf` 直接返回 200 `{"status":"ok","checks":{"nginx":"ok"}}`，给外部可用性监控用。
 
 **壳翻译了，正文基本没有。** 规章是有处分效力的文本，非官方译本不该由这里直接发布，
-所以英文侧只有首页、《平台总则》的正式译本 `en_US/regulation.md`，其余导航和侧栏
+所以英文侧只有首页、《平台总则》的正式译本 `en_US/regulation.md` 和隐私说明
+`en_US/privacy.md`，其余导航和侧栏
 指向 `zh_CN/` 下的中文页面，`/en_US/` 首页上写明了这一点。`themeConfig.i18nRouting`
 因此设成 `false` —— 打开后切换语言会把 `/zh_CN/atc` 换成 `/en_US/atc`，那个文件不
 存在，会 404；关掉之后切换语言落在该语言的首页。
