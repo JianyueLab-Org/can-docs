@@ -61,9 +61,11 @@ After sign-in, the browser stores a cookie named `can_session` for the domain `.
 | Voice token | Up to 10 minutes |
 | Public track (looked up by CAN ID) | While online, and about 3 hours after disconnecting |
 | Position points (used for tracks) | 72 hours |
+| CRC coordination records (sessions, positions, tracks, strips) | 24 hours after the session ends or the last update; operation logs for up to about one more day |
 | Account record after closure | 1 year, then deleted |
 | Support report and client log e-mails | 90 days |
 | Promotion records, audit records of staff actions and case records | No fixed period; the CAN ID in them is replaced when the account closes |
+| Aeronautical data publication records | No fixed period; the editor's CAN ID in them is replaced after the account closes, normally within an hour |
 
 IP addresses used for rate limiting are stored in the database only as short-lived hashes and deleted after they expire. In-flight help messages are written to service logs, which rotate by size and have no fixed number of days.
 
