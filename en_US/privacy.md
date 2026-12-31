@@ -59,7 +59,7 @@ After sign-in, the browser stores a cookie named `can_session` for the domain `.
 | OAuth access token | 1 hour |
 | OAuth refresh token | Expires after 60 days without use |
 | Voice token | Up to 10 minutes |
-| Public track (looked up by CAN ID) | While online, and about 3 hours after disconnecting |
+| Public track (looked up by CAN ID) | While online only |
 | Position points (used for tracks) | 72 hours |
 | CRC coordination records (sessions, positions, tracks, strips) | 24 hours after the session ends or the last update; operation logs for up to about one more day |
 | Account record after closure | 1 year, then deleted |
@@ -75,7 +75,9 @@ The member database is backed up every hour to Cloudflare's object storage, for 
 
 ## What is public while you are connected
 
-While you are connected, other members can see your callsign, CAN ID, the name entered in your client and your position in the simulator through the data feed and the radar. This is part of shared flying, not a transfer of your account to a third party. The data feed and the radar need no sign-in: anyone can read them, and third parties may keep their own copies.
+While you are connected, the data feed and the radar publish your callsign, CAN ID, position in the simulator, flight plan (without remarks) and connection time, and for controllers also the rating, frequency, position and ATIS text. This is part of shared flying, not a transfer of your account to a third party. The data feed and the radar need no sign-in: anyone can read them, and third parties may keep their own copies. After you disconnect, the data feed and track lookups no longer return you.
+
+The name entered in your client and your flight plan remarks are not in the public data feed or on the radar. Other members who are connected at the same time can still see them through flight and controller clients.
 
 A help message sent with `.wallop` is written to service logs with your callsign, CAN ID and rating, and may be forwarded to a Discord channel used by the Management Group.
 
@@ -111,6 +113,7 @@ We do not sell personal data or provide it for advertising. These parties receiv
 | The voice server's network provider | IP address and voice traffic that passes through it | When you use voice |
 | Discord, Tencent (QQ) | Your conversation with the bot and your user ID on the platform; Discord may also receive in-flight help messages | When you use the bot or send a help message |
 | SimBrief | SimBrief Pilot ID | When a flight plan is read after you enter the ID |
+| Esri | IP address and browser information | When you open the web radar or the aeronautical data editor, whose map tiles your browser loads directly |
 | Google | E-mails sent to `support@jianyuelab.co` | When you send a privacy request or complaint |
 
 ## Processing outside the UK
@@ -168,7 +171,7 @@ The export does not contain:
 
 The export lists these excluded categories; that does not mean such records exist. To find out more, contact us through the [support page](https://ceruleanavi.net/support).
 
-You can correct your display name on the [account page](https://ceruleanavi.net/account), up to three times every 24 hours. The name shown in the data feed and on the radar comes from your client and does not change with it.
+You can correct your display name on the [account page](https://ceruleanavi.net/account), up to three times every 24 hours. The name other connected members see in their clients comes from your client and does not change with it.
 
 ## Your rights
 
